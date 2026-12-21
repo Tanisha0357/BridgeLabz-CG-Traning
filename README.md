@@ -31,12 +31,29 @@
 
 ---
 
+## Day 3 – Java Programming Practice
+
+**Date:** 21-12-2026
+
+### Programs Completed
+
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | `Capg9.java` | Smart Thermostat Seasonal Energy Mode Selector |
+| 2 | `Capg10.java` | Combined Access Rights Checker (View, Edit, Delete) |
+| 3 | `Capg11.java` | University Ending Score & Honors Standing Converter |
+| 4 | `Capg12.java` | Water Supply Meter Tiered Commercial Bill |
+
+**Status:** Completed 4 programs.
+
+---
+
 ## Training Summary
 
 | Details | Count |
 |---|:---:|
-| Total Training Days | 2 |
-| Total Programs Completed | 8 |
+| Total Training Days | 3 |
+| Total Programs Completed | 12 |
 | Programming Language | Java |
 
 ---
