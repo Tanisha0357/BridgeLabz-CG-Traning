@@ -47,6 +47,19 @@
 **Status:** Completed 4 programs.
 
 ---
+## Day 4 – Java Programming Practice
+
+**Date:** 22-12-2026
+
+### Programs Completed
+
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | `Capg13.java` | Exact Change Coin & Note Minimum Breakdown |
+| 2 | `Capg14.java` | Train Arrival 24-Hour Time Addition With Day Wrap |
+| 3 | `Capg15.java` | Parcel Delivery Priority Lane Score Assigner |
+
+**Status:** Completed 3 programs.
 
 ## Training Summary
 
