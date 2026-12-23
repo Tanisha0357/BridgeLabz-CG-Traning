@@ -76,12 +76,13 @@
 | 5 | `Capg20.java` | Daily Profit Best Unbroken Streak Total |
 
 **Status:** Completed 5 programs.
+
 ## Training Summary
 
 | Details | Count |
 |---|:---:|
-| Total Training Days | 4 |
-| Total Programs Completed | 15 |
+| Total Training Days | 5 |
+| Total Programs Completed | 20 |
 | Programming Language | Java |
 
 ---
