@@ -61,6 +61,21 @@
 
 **Status:** Completed 3 programs.
 
+## Day 5 – Java Programming Practice
+
+**Date:** 23-12-2026
+
+### Programs Completed
+
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | `Capg16.java` | Spiral Clockwise 3x3 Warehouse Shelf Walk |
+| 2 | `Capg17.java` | Grid 90-Degree Clockwise Floor Plan Rotator |
+| 3 | `Capg18.java` | Terrain Map Saddle-Point Lookout Spotter |
+| 4 | `Capg19.java` | Number Triangle Pascal Rows Builder (5 Rows) |
+| 5 | `Capg20.java` | Daily Profit Best Unbroken Streak Total |
+
+**Status:** Completed 5 programs.
 ## Training Summary
 
 | Details | Count |
