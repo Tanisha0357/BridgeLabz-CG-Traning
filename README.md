@@ -93,8 +93,8 @@
 
 | Details | Count |
 |---|:---:|
-| Total Training Days | 5 |
-| Total Programs Completed | 20 |
+| Total Training Days | 6 |
+| Total Programs Completed | 23 |
 | Programming Language | Java |
 
 ---
