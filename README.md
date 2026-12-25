@@ -77,6 +77,18 @@
 
 **Status:** Completed 5 programs.
 
+## Day 6 – Java Programming Practice
+**Date:** 24-12-2026
+### Programs Completed
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | `Capg21.java` | Grid Row-Zero Cleaner (Without Chain Reaction) |
+| 2 | `Capg22.java` | Stock Price Single Buy-Then-Sell Best Profit |
+| 3 | `Capg23.java` | Number Line Longest Consecutive Run Spotter |
+
+**Status:** Completed 4 programs.
+
+
 ## Training Summary
 
 | Details | Count |
