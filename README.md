@@ -88,7 +88,7 @@
 
 **Status:** Completed 3 programs.
 
-## Day 6 – Java Programming Practice
+## Day 7 – Java Programming Practice
 **Date:** 26-12-2026
 ### Programs Completed
 | S.No. | File Name | Problem Name |
