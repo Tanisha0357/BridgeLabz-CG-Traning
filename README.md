@@ -86,15 +86,25 @@
 | 2 | `Capg22.java` | Stock Price Single Buy-Then-Sell Best Profit |
 | 3 | `Capg23.java` | Number Line Longest Consecutive Run Spotter |
 
-**Status:** Completed 4 programs.
+**Status:** Completed 3 programs.
 
+## Day 6 – Java Programming Practice
+**Date:** 26-12-2026
+### Programs Completed
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | `Capg24.java` | Hollow Symmetrical Diamond Star Frame Printer |
+| 2 | `Capg25.java` | Number Factorization Prime Building Blocks Printer |
+| 3 | `Capg26.java` | Bank Deposit Batch Multi-Rule Filter With Early Abort |
+
+**Status:** Completed 3 programs.
 
 ## Training Summary
 
 | Details | Count |
 |---|:---:|
-| Total Training Days | 6 |
-| Total Programs Completed | 23 |
+| Total Training Days | 7 |
+| Total Programs Completed | 26 |
 | Programming Language | Java |
 
 ---
